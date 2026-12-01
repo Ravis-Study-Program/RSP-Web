@@ -2525,11 +2525,11 @@ __metadata:
   linkType: hard
 
 "@tiptap/core@npm:^3.5.3":
-  version: 3.5.3
-  resolution: "@tiptap/core@npm:3.5.3"
+  version: 3.35.1
+  resolution: "@tiptap/core@npm:3.35.1"
   peerDependencies:
-    "@tiptap/pm": ^3.5.3
-  checksum: 10c0/421e6e30fab47827095d788374f94498a8dc2e92d8e3e292df1eeadc124e4ce7877e2542089c3fae0e6365be6ca01781807ac1423c116a6460260288d3726873
+    "@tiptap/pm": 3.35.1
+  checksum: 10c0/2aea2f685deade17c971c43f218338325d52a6362bc77a89485098e018fa8bcbb3c17ff2cb5937d674e68c37d06b956e054c1d25920ebeb76d3fa4405fd94c3f
   languageName: node
   linkType: hard
 
